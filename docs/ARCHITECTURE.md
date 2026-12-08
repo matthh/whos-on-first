@@ -1,6 +1,6 @@
 # Who's On First — Architecture
 
-**Last reviewed: 2026-12-01**
+**Last reviewed: 2026-12-08**
 
 ## Purpose
 
@@ -151,7 +151,7 @@ solver says so plainly instead of exhausting its search and reporting a generic
 
 | Layer | Technology |
 |---|---|
-| Framework | Next.js 15.5.28 App Router (TypeScript) |
+| Framework | Next.js 15.5.29 App Router (TypeScript) |
 | UI | React 19, Tailwind v4, @dnd-kit (drag-and-drop) |
 | Database | Neon Postgres (serverless driver) via Drizzle ORM |
 | Auth | Custom HMAC session token + Google OAuth |
