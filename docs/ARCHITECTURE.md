@@ -1,6 +1,6 @@
 # Who's On First — Architecture
 
-**Last reviewed: 2026-12-08**
+**Last reviewed: 2026-12-15**
 
 ## Purpose
 
